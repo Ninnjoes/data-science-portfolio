@@ -1,16 +1,5 @@
-# Virtual Environments
 venv/
-env/
-.venv/
-
-# Python cache
 __pycache__/
-*.py[cod]
-*$py.class
-
-# Jupyter Checkpoints
-.ipynb_checkpoints/
-
-# OS specific
+*.pyc
 .DS_Store
-Thumbs.db
+exercises/

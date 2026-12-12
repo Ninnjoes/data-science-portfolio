@@ -1,0 +1,58 @@
+{
+  "dataset_summary": {
+    "provinces": 77,
+    "total_raw_province_months": 5544,
+    "supervised_post_warmup_rows": 4620,
+    "train_cv_period": "2020-01 to 2023-12 (3,696 rows)",
+    "out_of_time_holdout_period": "2024-01 to 2024-12 (924 rows)"
+  },
+  "expanding_window_4fold_cv_mean_rmse": {
+    "seasonal_naive": "35.61 +/- 18.65",
+    "ridge": "24.14 +/- 6.95",
+    "random_forest": "30.27 +/- 8.25"
+  },
+  "holdout_2024_metrics": {
+    "seasonal_naive_baseline": {
+      "rmse": 20.05,
+      "mae": 12.6,
+      "mape_pct": 14.74,
+      "r2": 0.9153
+    },
+    "ridge_regression": {
+      "rmse": 20.52,
+      "mae": 13.11,
+      "mape_pct": 16.54,
+      "r2": 0.9113
+    },
+    "random_forest_regressor": {
+      "rmse": 17.52,
+      "mae": 10.71,
+      "mape_pct": 13.01,
+      "r2": 0.9354
+    }
+  },
+  "random_forest_rmse_reduction_vs_naive_pct": 12.62,
+  "random_forest_rmse_reduction_vs_ridge_pct": 14.62,
+  "top_5_features": [
+    {
+      "feature": "lag_1m",
+      "importance": 0.8201
+    },
+    {
+      "feature": "month_cos",
+      "importance": 0.073
+    },
+    {
+      "feature": "rolling_mean_3m",
+      "importance": 0.0232
+    },
+    {
+      "feature": "month",
+      "importance": 0.0159
+    },
+    {
+      "feature": "momentum_1m_vs_3m",
+      "importance": 0.0142
+    }
+  ]
+}
